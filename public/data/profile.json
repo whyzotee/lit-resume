@@ -103,7 +103,7 @@
     {
       "name": "cedt-phone",
       "details": "Developed a Python web crawler using Regex to collect smartphone specifications and export the data as CSV.",
-      "url": "https://github.com/whyzotee/cedt-phone",
+      "url": "github.com/whyzotee/cedt-phone",
       "hide": false
     }
   ],
