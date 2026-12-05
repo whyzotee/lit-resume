@@ -7,7 +7,7 @@ export function headerTemplate(profile: IProfileResp) {
   const sourceLink = profile.resumeUrl?.sourceLink || "";
   const dataLink = sourceLink ? `${sourceLink}/blob/main/public/data/profile.json` : "";
 
-  return html`<header class="web-only text-center px-4 py-3 sm:p-6 bg-green-400 text-white w-full">
+  return html`<header class="web-only text-center px-4 py-3 sm:p-6 bg-[#FFDAB9] w-full">
     <h1 class="text-2xl sm:text-4xl">Resumette</h1>
     <div class="flex flex-wrap justify-center items-center gap-x-4 gap-y-1 mt-1">
       <button data-print disabled class="underline text-base sm:text-lg py-1">[Print]</button>
@@ -50,7 +50,7 @@ export function mainTemplate(profile: IProfileResp) {
           <hr />
           <ul class="text-left list-disc pl-5 sm:pl-8 print:pl-6 wrap-break-word">
             ${technologies.map(
-              (tech) => html`
+    (tech) => html`
                 <resume-hideable>
                   <li>
                     <div class="flex flex-col sm:flex-row print:flex-row">
@@ -62,7 +62,7 @@ export function mainTemplate(profile: IProfileResp) {
                   </li>
                 </resume-hideable>
               `,
-            )}
+  )}
           </ul>
         </resume-hideable>
       </section>
@@ -73,12 +73,12 @@ export function mainTemplate(profile: IProfileResp) {
           <hr />
           <ul class="text-left list-disc pl-5 sm:pl-8 print:pl-6 wrap-break-word">
             ${educations.map(
-              (edu) => html`
+    (edu) => html`
                 <resume-hideable>
                   <li><strong>${edu.head}</strong>, ${edu.details}</li>
                 </resume-hideable>
               `,
-            )}
+  )}
           </ul>
         </resume-hideable>
       </section>
@@ -97,7 +97,7 @@ export function mainTemplate(profile: IProfileResp) {
           <hr />
           <ul class="text-left list-disc pl-5 sm:pl-8 print:pl-6 wrap-break-word">
             ${projects.map(
-              (project) => html`
+    (project) => html`
                 <resume-hideable ?hide=${project.hide}>
                   <li>
                     <strong>${project.name}</strong>
@@ -108,7 +108,7 @@ export function mainTemplate(profile: IProfileResp) {
                   </li>
                 </resume-hideable>
               `,
-            )}
+  )}
           </ul>
         </resume-hideable>
       </section>
@@ -119,12 +119,12 @@ export function mainTemplate(profile: IProfileResp) {
           <hr />
           <ul class="text-left list-disc pl-5 sm:pl-8 print:pl-6 wrap-break-word">
             ${interests.map(
-              (interest) => html`
+    (interest) => html`
                 <resume-hideable>
                   <li>${interest}</li>
                 </resume-hideable>
               `,
-            )}
+  )}
           </ul>
         </resume-hideable>
       </section>
@@ -135,12 +135,12 @@ export function mainTemplate(profile: IProfileResp) {
           <hr />
           <ul class="text-left list-disc pl-5 sm:pl-8 print:pl-6 wrap-break-word">
             ${certificates.map(
-              (cert) => html`
+    (cert) => html`
                 <resume-hideable>
                   <li><a href="${cert.link}" target="_blank" rel="noreferrer">${cert.name}</a></li>
                 </resume-hideable>
               `,
-            )}
+  )}
           </ul>
         </resume-hideable>
       </section>
