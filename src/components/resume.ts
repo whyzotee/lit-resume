@@ -50,7 +50,7 @@ export function mainTemplate(profile: IProfileResp) {
           <hr />
           <ul class="text-left list-disc pl-5 sm:pl-8 print:pl-6 wrap-break-word">
             ${technologies.map(
-    (tech) => html`
+              (tech) => html`
                 <resume-hideable>
                   <li>
                     <div class="flex flex-col sm:flex-row print:flex-row">
@@ -62,7 +62,7 @@ export function mainTemplate(profile: IProfileResp) {
                   </li>
                 </resume-hideable>
               `,
-  )}
+            )}
           </ul>
         </resume-hideable>
       </section>
@@ -73,12 +73,12 @@ export function mainTemplate(profile: IProfileResp) {
           <hr />
           <ul class="text-left list-disc pl-5 sm:pl-8 print:pl-6 wrap-break-word">
             ${educations.map(
-    (edu) => html`
+              (edu) => html`
                 <resume-hideable>
                   <li><strong>${edu.head}</strong>, ${edu.details}</li>
                 </resume-hideable>
               `,
-  )}
+            )}
           </ul>
         </resume-hideable>
       </section>
@@ -97,7 +97,7 @@ export function mainTemplate(profile: IProfileResp) {
           <hr />
           <ul class="text-left list-disc pl-5 sm:pl-8 print:pl-6 wrap-break-word">
             ${projects.map(
-    (project) => html`
+              (project) => html`
                 <resume-hideable ?hide=${project.hide}>
                   <li>
                     <strong>${project.name}</strong>
@@ -108,7 +108,7 @@ export function mainTemplate(profile: IProfileResp) {
                   </li>
                 </resume-hideable>
               `,
-  )}
+            )}
           </ul>
         </resume-hideable>
       </section>
@@ -119,12 +119,12 @@ export function mainTemplate(profile: IProfileResp) {
           <hr />
           <ul class="text-left list-disc pl-5 sm:pl-8 print:pl-6 wrap-break-word">
             ${interests.map(
-    (interest) => html`
+              (interest) => html`
                 <resume-hideable>
                   <li>${interest}</li>
                 </resume-hideable>
               `,
-  )}
+            )}
           </ul>
         </resume-hideable>
       </section>
@@ -135,12 +135,12 @@ export function mainTemplate(profile: IProfileResp) {
           <hr />
           <ul class="text-left list-disc pl-5 sm:pl-8 print:pl-6 wrap-break-word">
             ${certificates.map(
-    (cert) => html`
+              (cert) => html`
                 <resume-hideable>
                   <li><a href="${cert.link}" target="_blank" rel="noreferrer">${cert.name}</a></li>
                 </resume-hideable>
               `,
-  )}
+            )}
           </ul>
         </resume-hideable>
       </section>
