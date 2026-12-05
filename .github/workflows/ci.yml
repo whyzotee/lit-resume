@@ -33,13 +33,13 @@ jobs:
       - uses: actions/setup-node@v7.0.0
         with:
           node-version-file: .node-version
-      - uses: denoland/setup-deno@v2.0.5
+      - uses: oven-sh/setup-bun@v2.2.0
         with:
-          deno-version: v2.9.6
+          bun-version: 1.3.14
       - name: Install locked dependencies
-        run: deno install --frozen
+        run: bun install --frozen-lockfile
       - name: Run ${{ matrix.name }}
-        run: deno task ${{ matrix.task }}
+        run: bun run ${{ matrix.task }}
       - name: Upload static site
         if: matrix.task == 'build'
         uses: actions/upload-artifact@v7.0.1
