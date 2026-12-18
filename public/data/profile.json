@@ -4,7 +4,7 @@
     "nickname": "Tee",
     "summary": "Computer Engineering student with hands-on experience in software development using Flutter. Currently exploring Rust to deepen my understanding of programming and low-level concepts. Passionate about software engineering, problem-solving, and continuously improving through hands-on learning.",
     "phone": "",
-    "email": "zenlektomyum@gmail.com",
+    "email": "chatnarint.b@gmail.com",
     "github": "whyzotee",
     "linkedin": "chanarint",
     "location": "Bangkok, Thailand",
@@ -17,7 +17,7 @@
   "technologies": [
     {
       "section": "Languages:",
-      "details": "Rust, Dart, Python, HTML, CSS, JavaScript, TypeScript"
+      "details": "Python, Rust, Dart, Go, HTML, CSS, JavaScript, TypeScript"
     },
     {
       "section": "Frameworks:",
@@ -39,7 +39,7 @@
   "educations": [
     {
       "head": "King Mongkut's Institute of Technology Ladkrabang",
-      "details": "B.Eng. in Computer Engineering (GPA 3.28), Expected 2027"
+      "details": "B.Eng. in Computer Engineering (GPA 3.23), Expected 2027"
     }
   ],
   "workExperiences": [
@@ -112,7 +112,7 @@
     "Software Engineering",
     "Open Source",
     "High-Performance Computing",
-    "Quantum computing"
+    "Quantum Computing"
   ],
   "certificates": [
     {
